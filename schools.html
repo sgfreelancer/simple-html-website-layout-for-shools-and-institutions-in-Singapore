@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Singapore School | Excellence in Education</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background: #003366;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1580582932707-520aed937b7b') center/cover;
+            color: white;
+            padding: 100px 40px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #ffcc00;
+            color: black;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px;
+            background: white;
+            margin: 20px;
+            border-radius: 8px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 6px;
+            text-align: center;
+        }
+
+        footer {
+            background: #003366;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background: #003366;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0055aa;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Singapore Excellence School</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Programs</a>
+        <a href="#">Admissions</a>
+        <a href="#">Facilities</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Empowering Future Leaders</h2>
+    <p>Quality education for primary, secondary, and higher learning in Singapore</p>
+    <a href="#" class="btn">Apply Now</a>
+</section>
+
+<section>
+    <h2>About Our Institution</h2>
+    <p>
+        We are a leading educational institution in Singapore committed to academic excellence,
+        innovation, and holistic student development. Our experienced faculty and modern
+        facilities ensure the best learning environment.
+    </p>
+</section>
+
+<section>
+    <h2>Our Programs</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Primary Education</h3>
+            <p>Strong academic foundation and creative learning.</p>
+        </div>
+        <div class="card">
+            <h3>Secondary Education</h3>
+            <p>Comprehensive curriculum and leadership training.</p>
+        </div>
+        <div class="card">
+            <h3>Diploma Programs</h3>
+            <p>Career-focused and industry-relevant courses.</p>
+        </div>
+        <div class="card">
+            <h3>Skill Development</h3>
+            <p>Technology, business, and practical skills training.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Facilities</h2>
+    <div class="grid">
+        <div class="card">Modern Classrooms</div>
+        <div class="card">Science Laboratories</div>
+        <div class="card">Library & Digital Resources</div>
+        <div class="card">Sports Complex</div>
+    </div>
+</section>
+
+<section>
+    <h2>Admissions Inquiry</h2>
+    <form>
+        <input type="text" placeholder="Student Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="text" placeholder="Program Interested In" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Submit Inquiry</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Singapore Excellence School | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
